@@ -1,4 +1,4 @@
-# 📊 Exploratory Data Analysis (EDA) on Smartphone Usage Dataset
+#  Exploratory Data Analysis (EDA) on Smartphone Usage Dataset
 
 <div align="center">
 
@@ -50,12 +50,12 @@ To analyze and visualize smartphone usage data in order to identify trends, patt
 
 ---
 
-## 📂 Dataset Information
+##  Dataset Information
 
 **Dataset:** Smartphone Usage Productivity Dataset
 
 <details>
-<summary>📊 Dataset Details</summary>
+<summary> Dataset Details</summary>
 
 - Total Records: 50,000
 - Domain: Smartphone Usage & Productivity
@@ -68,7 +68,7 @@ The dataset contains information related to smartphone usage behavior and produc
 
 ---
 
-## ⚙️ Workflow
+##  Workflow
 
 ```text
           DATASET
@@ -96,7 +96,7 @@ The dataset contains information related to smartphone usage behavior and produc
 
 ---
 
-## 📊 Analysis Performed
+##  Analysis Performed
 
 - **Data Exploration:** Examined dataset structure, columns, and data types.
 - **Missing Value Detection:** Checked the dataset for missing values.
@@ -106,7 +106,7 @@ The dataset contains information related to smartphone usage behavior and produc
 
 ---
 
-## 💡 Key Insights
+##  Key Insights
 
 - Explored patterns in smartphone usage behavior.
 - Analyzed distributions of numerical features.
@@ -116,7 +116,7 @@ The dataset contains information related to smartphone usage behavior and produc
 
 ---
 
-## ✅ Results
+##  Results
 
 Successfully performed Exploratory Data Analysis on a dataset containing 50,000 records.
 
@@ -124,7 +124,7 @@ Used Python libraries to explore data structure, examine statistical properties,
 
 ---
 
-## 📚 Conclusion
+##  Conclusion
 
 Exploratory Data Analysis is an essential stage of the Data Science workflow.
 
@@ -132,7 +132,7 @@ This project provided practical experience in understanding datasets, examining 
 
 ---
 
-## 👨‍💻 Developer
+##  Developer
 
 <div align="center">
 
@@ -150,8 +150,8 @@ Exploring data, building projects, and transforming information into meaningful 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:059669,100:064e3b&height=110&section=footer" width="100%"/>
 
-**📊 Explore Data. Discover Patterns. Create Insights.**
+** Explore Data. Discover Patterns. Create Insights.**
 
-*Made with ❤️ by Jahangir Ali*
+*Made by Jahangir Ali*
 
 </div>
