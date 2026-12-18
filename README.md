@@ -1,5 +1,3 @@
-#  Exploratory Data Analysis (EDA) on Smartphone Usage Dataset
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:059669,100:10b981&height=200&section=header&text=Smartphone%20Usage%20EDA&fontSize=35&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Exploring%20Data.%20Discovering%20Patterns.&descSize=15&descAlignY=60" width="100%"/>
