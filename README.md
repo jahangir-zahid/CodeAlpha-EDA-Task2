@@ -28,8 +28,6 @@ The objective is to explore the dataset, understand its structure, identify patt
 
 To analyze and visualize smartphone usage data in order to identify trends, patterns, and useful insights related to smartphone usage behavior and productivity.
 
----
-
 ## 🛠️ Tools & Technologies
 
 <div align="center">
