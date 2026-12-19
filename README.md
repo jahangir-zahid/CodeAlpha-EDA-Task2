@@ -18,8 +18,6 @@
 
 </div>
 
----
-
 ## 📌 Project Overview
 
 This project focuses on performing **Exploratory Data Analysis (EDA)** on a smartphone usage and productivity dataset using Python.
