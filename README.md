@@ -40,8 +40,6 @@ To analyze and visualize smartphone usage data in order to identify trends, patt
 
 </div>
 
----
-
 ##  Dataset Information
 
 **Dataset:** Smartphone Usage Productivity Dataset
