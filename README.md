@@ -24,8 +24,6 @@ This project focuses on performing **Exploratory Data Analysis (EDA)** on a smar
 
 The objective is to explore the dataset, understand its structure, identify patterns, examine numerical distributions, and discover meaningful insights through statistical analysis and visualization.
 
----
-
 ## 🎯 Aim
 
 To analyze and visualize smartphone usage data in order to identify trends, patterns, and useful insights related to smartphone usage behavior and productivity.
