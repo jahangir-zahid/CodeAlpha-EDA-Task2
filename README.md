@@ -104,8 +104,6 @@ Successfully performed Exploratory Data Analysis on a dataset containing 50,000 
 
 Used Python libraries to explore data structure, examine statistical properties, identify potential patterns, and visualize numerical distributions.
 
----
-
 ##  Conclusion
 
 Exploratory Data Analysis is an essential stage of the Data Science workflow.
