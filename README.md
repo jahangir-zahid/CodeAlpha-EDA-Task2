@@ -82,8 +82,6 @@ The dataset contains information related to smartphone usage behavior and produc
        Insights & Results
 ```
 
----
-
 ##  Analysis Performed
 
 - **Data Exploration:** Examined dataset structure, columns, and data types.
