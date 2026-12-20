@@ -56,8 +56,6 @@ To analyze and visualize smartphone usage data in order to identify trends, patt
 
 The dataset contains information related to smartphone usage behavior and productivity metrics.
 
----
-
 ##  Workflow
 
 ```text
