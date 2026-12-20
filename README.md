@@ -100,8 +100,6 @@ The dataset contains information related to smartphone usage behavior and produc
 - Checked dataset quality and completeness.
 - Developed an understanding of the dataset for potential future analysis.
 
----
-
 ##  Results
 
 Successfully performed Exploratory Data Analysis on a dataset containing 50,000 records.
