@@ -122,12 +122,12 @@ Exploring data, building projects, and transforming information into meaningful 
 
 </div>
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:059669,100:064e3b&height=110&section=footer" width="100%"/>
-
 ** Explore Data. Discover Patterns. Create Insights.**
 
 *Made by Jahangir Ali*
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:059669,100:064e3b&height=110&section=footer" width="100%"/>
 
 </div>
