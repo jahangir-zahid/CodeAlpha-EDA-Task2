@@ -110,8 +110,6 @@ Exploratory Data Analysis is an essential stage of the Data Science workflow.
 
 This project provided practical experience in understanding datasets, examining data quality, performing statistical exploration, and creating visualizations before moving toward advanced analytics and Machine Learning.
 
----
-
 ##  Developer
 
 <div align="center">
