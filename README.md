@@ -90,8 +90,6 @@ The dataset contains information related to smartphone usage behavior and produc
 - **Data Visualization:** Created histograms to understand numerical feature distributions.
 - **Pattern Identification:** Explored smartphone usage behavior and productivity-related patterns.
 
----
-
 ##  Key Insights
 
 - Explored patterns in smartphone usage behavior.
