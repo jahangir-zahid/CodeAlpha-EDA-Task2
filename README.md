@@ -122,7 +122,7 @@ Exploring data, building projects, and transforming information into meaningful 
 
 </div>
 
-** Explore Data. Discover Patterns. Create Insights.**
+**Explore Data. Discover Patterns. Create Insights.**
 
 *Made by Jahangir Ali*
 
